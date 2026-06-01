@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FastAPI Form</title>
+    <style>
+        table{
+            border: 2px solid black;
+            margin: 5px;
+            padding: 15px;
+        }
+        th{
+            color:black;
+            background-color: grey;
+            padding: 10px;
+
+        }
+        tr{
+            border:black solid 1px;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Weather searched history</h1>
+    <table>
+        <tr>
+        <th>Id</th>
+        <th>location</th>
+        <th>temperature</th>
+        <th>Description</th>
+        <th>Time</th>
+        </tr>
+    {% for item in records %}
+    <tr>
+        <td>{{ item.id }}</td>
+        <td>{{ item.city }}</td>
+        <td>{{ item.temperature }}</td>
+        <td>{{ item.description}}</td>
+        <td>{{ item.timestamp}}</td>
+        
+    </tr>
+    {% endfor %}
+    </table>
+</body>
+</html>

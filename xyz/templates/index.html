@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather API</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2rem; background: #f9fafb; color: #333; }
+        h1 { color:black; }
+        h2 { margin-top: 2rem; color: #111; }
+        a { color: #2563eb; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .card {
+            display: block;
+            padding: 1rem;
+            text-align: center;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+            background-color: black;
+        }
+        .blue { background: #1d4ed8; }
+        .green { background: #10b981; }
+        .yellow { background: #f59e0b; }
+        .gray { background: #6b7280; }
+        .search-bar {
+            margin-top: 1rem;
+        }
+        input[type="text"] { padding: 0.5rem; border: 1px solid #ccc; border-radius: 5px; }
+        button { padding: 0.5rem 1rem; border: none; border-radius: 5px; background: black; color: white; cursor: pointer; }
+        button:hover { background: black; color:white; }
+        footer {
+            margin-top: 2rem;
+            text-align: center;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+<h1>🌤 Weather API</h1>
+
+
+<!-- Live clock -->
+<p id="datetime"></p>
+
+<!-- Navigation cards -->
+<div class="nav-grid">
+    <a href="/search" class="card"> Search Weather</a>
+</div>
+<!-- history  -->
+ <div class="nav-grid">
+    <a href="/history" class="card"> Search Weather history</a>
+</div>
+
+<script>
+    // live clock
+    function updateTime() {
+        const now = new Date();
+        document.getElementById("datetime").innerText =
+            "🕒 " + now.toLocaleString();
+    }
+    setInterval(updateTime, 1000);
+    updateTime();
+</script>
+</body>
+</html>

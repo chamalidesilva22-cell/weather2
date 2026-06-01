@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Search App</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2rem; background: #f9fafb; color: #111827; }
+        h1 { color: black; }
+        form { margin-bottom: 1.5rem; }
+        input[type="text"] { padding: 0.5rem; border: 1px solid #ccc; border-radius: 5px; }
+        button { padding: 0.5rem 1rem; background: black; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: white; color: black; border: 1px solid black; }
+    </style>
+</head>
+<body>
+<h1>🌦 Weather Search</h1>
+
+<form id="searchForm" action="/weatherq/" type="GET">
+    <label for="city">Enter City:</label>
+    <input type="text" id="city" name="city" required>
+    <button type="submit">Check Weather</button>
+</form>
+
+
+      
+</body>
+</html> 
